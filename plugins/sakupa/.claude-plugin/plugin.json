@@ -1,7 +1,7 @@
 {
   "name": "sakupa",
   "displayName": "Sakupa for Company Websites",
-  "version": "1.6.6",
+  "version": "1.6.7",
   "description": "Publish and manage company websites from AI chat without a Sakupa account. Renewable 30-day free sites; hosting from JPY 200/site/month. Custom domains require a subscription; email forms have monthly quotas.",
   "author": {
     "name": "Sakupa",
@@ -25,7 +25,13 @@
     "独自ドメイン",
     "中小企業",
     "店舗ホームページ",
-    "お問い合わせフォーム"
+    "お問い合わせフォーム",
+    "ホームページ作成",
+    "静的サイト",
+    "mcp",
+    "claude",
+    "muse",
+    "ai-agent"
   ],
   "mcpServers": "./.mcp.json"
 }

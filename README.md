@@ -7,7 +7,7 @@ so the plugin is always on the latest published version.
 
 Product: https://sakupa.com/product/ · Full guide: https://sakupa.com/manual/ · Release timeline: https://sakupa.com/timeline/
 
-[FAQ](https://sakupa.com/faq/) · [Security and recovery](https://sakupa.com/security/) · [Platform comparison](https://sakupa.com/compare/)
+[FAQ](https://sakupa.com/faq/) · [Security and recovery](https://sakupa.com/security/) · [Platform comparison](https://sakupa.com/compare/) · [Muse, Claude and other AI assistants](https://sakupa.com/assistants/)
 
 ## 日本語：企業・店舗のホームページ
 
@@ -56,6 +56,7 @@ The skill itself creates no project files until the user chooses and authorizes 
 | Claude Code | `claude mcp add --transport stdio --scope user sakupa -- npx -y @sakupa/mcp@latest` |
 | Codex | `codex mcp add sakupa -- npx -y @sakupa/mcp@latest` |
 | Gemini CLI | `gemini mcp add sakupa npx -y @sakupa/mcp@latest` |
+| Muse Code | add `{"sakupa": {"transport": "stdio", "command": "npx", "args": ["-y", "@sakupa/mcp@latest"]}}` to `mcp_servers` in `~/.config/muse/settings.json` ([format](https://dev.meta.ai/docs/muse-code/extending)) |
 | VS Code | `code --add-mcp '{"name":"sakupa","command":"npx","args":["-y","@sakupa/mcp@latest"]}'` |
 | Any MCP host | add the JSON below to its MCP configuration |
 
@@ -72,6 +73,8 @@ The skill itself creates no project files until the user chooses and authorizes 
 
 Or just tell your AI tool: *"Install the official Sakupa plugin from myerwang/sakupa-plugin
 and verify it."* Tools with a plugin system install the plugin; the others can use the JSON above.
+A personal agent such as Muse takes the same sentence and keeps the website files and the site
+credential in its own environment.
 
 ## Layout
 
