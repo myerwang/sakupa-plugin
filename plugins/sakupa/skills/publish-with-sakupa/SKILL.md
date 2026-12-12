@@ -124,6 +124,12 @@ confirmation; subscription cancellation is confirmed on Stripe.
 
 For problems, use `help` first. Customer-service requests use `support`; submit
 `report` only when `help` authorizes it and the user approves the sanitized preview.
+If Sakupa genuinely lacks a capability, finish what you can and offer `feedback`
+once in this chat. Stop if declined. Summarize just the goal and the gap, even
+before a site exists. Never include a transcript, files, credentials or inferred
+contact details. The user may volunteer an email solely for a personal note if
+the feature becomes available. Show the exact preview, wait for explicit approval,
+and give them the reference. Never promise implementation or timing.
 The current MCP instructions, tool schema and results govern exact continuation.
 
 More: [product](https://sakupa.com/product/) ·
